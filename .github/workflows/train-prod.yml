@@ -9,6 +9,7 @@ on:
       - 'src/train-model-parameters.py'
       - 'src/job.yml'
 
+
 permissions:
   contents: read
   issues: write
